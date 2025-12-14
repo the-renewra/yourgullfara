@@ -28,6 +28,7 @@
     "test:api": "vitest run --dir tests/api --passWithNoTests",
     "test:watch": "vitest",
     "test:smoke": "playwright test --config playwright.config.ts --project=chromium --grep \"@smoke\"",
+    "smoke:staging": "bash scripts/smoke-test.sh",
     "test:e2e": "playwright test --config playwright.config.ts",
     "test:ci": "npm run lint && npm run test:unit && npm run test:integration && npm run test:api && npm run test:smoke",
     "lint": "eslint . --ext .js,.jsx,.ts,.tsx",

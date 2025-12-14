@@ -1,13 +1,14 @@
-> **[ARCHIVED]**: Migration notes and Supabase-to-Firebase playbook
->
-> This document records the prior migration from Supabase to Firebase and
-> contains legacy scripts and commands used during that process. The live
-> codebase now uses Firebase for persistence. Keep this document for audit
-> purposes only; do not follow it as the current deployment source of truth.
+# [ARCHIVED] Firebase Migration Log
 
-# EDGIFY MIGRATION: VERCEL EDGE + FIREBASE - FINAL IMPLEMENTATION SPEC
+**Status:** Historical migration notes (Supabase → Firebase)
 
-**RATING: 8/10** - Production-ready with critical gaps filled
+**Current persistence:** Firestore (via `lib/firestore/`)
+
+**Current runtime:** Workers prototype (`workers/`)
+
+**Archived:** `gulfara/archive/supabase-migration/`
+
+---
 
 ---
 

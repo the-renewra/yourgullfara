@@ -17,6 +17,17 @@ export default defineConfig(({ mode, command }) => {
       port: 5173,
       open: true,
       hmr: { overlay: false },
+      // Proxy API requests to staging when VITE_API_BASE is provided in env
+      proxy: env.VITE_API_BASE
+        ? {
+            '/api': {
+              target: env.VITE_API_BASE,
+              changeOrigin: true,
+              secure: false,
+              rewrite: (path) => path.replace(/^\/api/, '/api'),
+            },
+          }
+        : undefined,
     },
     resolve: {
       alias: {
@@ -39,6 +50,7 @@ export default defineConfig(({ mode, command }) => {
       },
     },
     define: {
+      'import.meta.env.VITE_API_BASE': JSON.stringify(env.VITE_API_BASE || ''),
       'import.meta.env.VITE_CLERK_PUBLISHABLE_KEY': JSON.stringify(env.VITE_CLERK_PUBLISHABLE_KEY),
       'import.meta.env.VITE_UPDATE_HABIT_URL': JSON.stringify(env.VITE_UPDATE_HABIT_URL),
     },

@@ -1,12 +1,10 @@
-> **[ARCHIVED]**: Supabase Edge Functions examples (legacy)
->
-> These Edge Function examples demonstrate Supabase-based deployments used
-> during the project's historical architecture. The repository has migrated
-> to Firebase for persistence — these examples are retained for audit and
-> migration reference only. Do not deploy them in Firebase-only environments.
+# [ARCHIVED] Supabase Edge Functions
 
-Edge Functions (deployment-ready)
-=================================
+**Archived:** `gulfara/archive/supabase-migration/edge-functions.md`
+
+**Current:** Firebase + Workers (see `workers/` and `lib/firestore/`)
+
+---
 
 Purpose
 -------
